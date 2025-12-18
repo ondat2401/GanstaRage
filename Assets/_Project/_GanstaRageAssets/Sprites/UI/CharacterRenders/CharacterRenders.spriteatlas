@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CharacterRenders
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 2417d0712860b3041a642f6770d7262d, type: 3}
+    - {fileID: 2800000, guid: 38bb916a3e5caf64bad7bf817fb6e485, type: 3}
+    - {fileID: 2800000, guid: 08b666940cd3eae4ca9ca6388b93a2be, type: 3}
+    - {fileID: 2800000, guid: 4793843d0fea2634d8fa7d0af476345e, type: 3}
+    - {fileID: 2800000, guid: 315e5638534f7144e818c9c1ae5c0c9c, type: 3}
+    - {fileID: 2800000, guid: 5615fa9abdfdf2c45b519c2cf16205b6, type: 3}
+    - {fileID: 2800000, guid: 5ae6507013db03847bf4156282b1bba3, type: 3}
+    - {fileID: 2800000, guid: 034dac1646bd7eb4099b56f2213de642, type: 3}
+    - {fileID: 2800000, guid: 61c0342a998ed844cbbc2b70b36a0ea4, type: 3}
+    - {fileID: 2800000, guid: 45e5450a8f4b12548b12ce3d3052ad1c, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 5ae6507013db03847bf4156282b1bba3, type: 3}
+  - {fileID: 21300000, guid: 2417d0712860b3041a642f6770d7262d, type: 3}
+  - {fileID: 21300000, guid: 08b666940cd3eae4ca9ca6388b93a2be, type: 3}
+  - {fileID: 21300000, guid: 034dac1646bd7eb4099b56f2213de642, type: 3}
+  - {fileID: 21300000, guid: 315e5638534f7144e818c9c1ae5c0c9c, type: 3}
+  - {fileID: 21300000, guid: 45e5450a8f4b12548b12ce3d3052ad1c, type: 3}
+  - {fileID: 21300000, guid: 61c0342a998ed844cbbc2b70b36a0ea4, type: 3}
+  - {fileID: 21300000, guid: 38bb916a3e5caf64bad7bf817fb6e485, type: 3}
+  - {fileID: 21300000, guid: 5615fa9abdfdf2c45b519c2cf16205b6, type: 3}
+  - {fileID: 21300000, guid: 4793843d0fea2634d8fa7d0af476345e, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Level_7
+  - Level_1
+  - Level_3
+  - Level_8
+  - Level_5
+  - Level_10
+  - Level_9
+  - Level_2
+  - Level_6
+  - Level_4
+  m_RenderDataMap: {}
+  m_Tag: CharacterRenders
+  m_IsVariant: 0

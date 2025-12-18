@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b2425a2284af743826c689403a4924, type: 3}
+  m_Name: Stripes
+  m_EditorClassIdentifier: 
+  m_functionInfo: "// Made with Amplify Shader Editor\n// Available at the Unity
+    Asset Store - http://u3d.as/y3X \n/*ASEBEGIN\nVersion=18301\n1008;296;1167;721;367.5361;643.9628;1.3;True;False\nNode;AmplifyShaderEditor.SimpleAddOpNode;7;-601.1328,-261.9341;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.RegisterLocalVarNode;60;-388.2037,2.865064;Inherit;False;Count;-1;True;1;0;INT;0;False;1;INT;0\nNode;AmplifyShaderEditor.FunctionInput;13;-515.6245,-177.033;Inherit;False;Count;0;3;False;1;0;INT;2;False;1;INT;0\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;58;-1272.745,-84.72733;Inherit;False;2;2;0;FLOAT;0;False;1;INT;2;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleAddOpNode;16;-124.4238,-191.897;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;5;-745.6328,-174.934;Inherit;False;Offset;1;2;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.ClampOpNode;51;243.6064,-262.5775;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;17;-365.8238,-86.79704;Inherit;False;Width
+    Shift;1;4;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleSubtractOpNode;52;-46.39355,-429.5775;Inherit;False;2;0;INT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.GetLocalVarNode;61;-274.2441,-457.7608;Inherit;False;60;Count;1;0;OBJECT;;False;1;INT;0\nNode;AmplifyShaderEditor.RangedFloatNode;56;-1301.682,-167.5394;Inherit;False;Constant;_1;1;0;0;Create;True;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0\nNode;AmplifyShaderEditor.RangedFloatNode;53;-250.3936,-370.5775;Inherit;False;Constant;_One;One;0;0;Create;True;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0\nNode;AmplifyShaderEditor.TexCoordVertexDataNode;1;-1364.129,-287.2056;Inherit;False;0;2;0;5;FLOAT2;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4\nNode;AmplifyShaderEditor.FractNode;8;-455.6209,-261.5645;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;2;-1120.683,-277.9175;Inherit;False;UV;2;0;False;1;0;FLOAT2;0,0;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;9;-981.9991,-269.1261;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.BreakToComponentsNode;6;-843.6328,-279.934;Inherit;False;FLOAT2;1;0;FLOAT2;0,0;False;16;FLOAT;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT;5;FLOAT;6;FLOAT;7;FLOAT;8;FLOAT;9;FLOAT;10;FLOAT;11;FLOAT;12;FLOAT;13;FLOAT;14;FLOAT;15\nNode;AmplifyShaderEditor.SimpleDivideOpNode;55;-1124.682,-145.5394;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FloorOpNode;15;41.59382,-269.5147;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;11;-1429.063,-91.08081;Inherit;False;Width;1;1;False;1;0;FLOAT;0.1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;14;-294.125,-211.233;Inherit;False;2;2;0;FLOAT;0;False;1;INT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.GetLocalVarNode;62;-1471.244,-8.760803;Inherit;False;60;Count;1;0;OBJECT;;False;1;INT;0\nNode;AmplifyShaderEditor.FunctionOutput;0;417.3047,-263.3625;Inherit;True;True;-1;Output;0;False;1;0;FLOAT;0;False;1;FLOAT;0\nWireConnection;7;0;6;0\nWireConnection;7;1;5;0\nWireConnection;60;0;13;0\nWireConnection;58;0;11;0\nWireConnection;58;1;62;0\nWireConnection;16;0;14;0\nWireConnection;16;1;17;0\nWireConnection;51;0;15;0\nWireConnection;51;2;52;0\nWireConnection;52;0;61;0\nWireConnection;52;1;53;0\nWireConnection;8;0;7;0\nWireConnection;2;0;1;0\nWireConnection;9;0;2;0\nWireConnection;9;1;55;0\nWireConnection;6;0;9;0\nWireConnection;55;0;56;0\nWireConnection;55;1;58;0\nWireConnection;15;0;16;0\nWireConnection;14;0;8;0\nWireConnection;14;1;13;0\nWireConnection;0;0;51;0\nASEEND*/\n//CHKSM=CA8F855E669822C788754FBDF601EF231F6B682F"
+  m_functionName: 
+  m_description: "\t\t\t\t"
+  m_additionalIncludes:
+    m_additionalIncludes: []
+    m_outsideIncludes: []
+  m_additionalPragmas:
+    m_additionalPragmas: []
+    m_outsidePragmas: []
+  m_additionalDirectives:
+    m_validData: 0
+    m_isDirty: 0
+    m_moduleName: ' Additional Directives'
+    m_independentModule: 1
+    m_additionalDirectives: []
+    m_shaderFunctionDirectives: []
+    m_nativeDirectives: []
+    m_nativeDirectivesIndex: -1
+    m_nativeDirectivesFoldout: 0
+    m_directivesSaveItems: []
+  m_nodeCategory: 0
+  m_customNodeCategory: Patterns
+  m_previewPosition: 0
+  m_hidden: 0

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b2425a2284af743826c689403a4924, type: 3}
+  m_Name: Rim
+  m_EditorClassIdentifier: 
+  m_functionInfo: "// Made with Amplify Shader Editor\n// Available at the Unity
+    Asset Store - http://u3d.as/y3X \n/*ASEBEGIN\nVersion=18935\n2560;0;2560;1379;2395.198;1096.614;1;True;False\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;9;440.7082,-218.9429;Inherit;False;2;2;0;FLOAT;0;False;1;COLOR;0,0,0,0;False;1;COLOR;0\nNode;AmplifyShaderEditor.FunctionInput;15;-1770.984,-404.7779;Inherit;False;Shadows;1;5;False;1;0;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.NegateNode;41;-1695.356,-264.8917;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleMinOpNode;43;-1349.572,-338.8799;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleAddOpNode;27;-1528.017,-340.6678;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;47;748.9414,-221.8476;Inherit;False;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0\nNode;AmplifyShaderEditor.LightAttenuation;46;89.67262,45.58389;Inherit;False;0;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;44;63.37573,131.9982;Inherit;False;Extra
+    Shadow Intensity;1;8;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;21;785.5665,-31.68992;Inherit;False;Rim
+    Intensity;1;4;False;1;0;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.OneMinusNode;39;-829.9725,-318.7139;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.StepOpNode;16;5.966797,-310.3899;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;50;-1959.315,-261.539;Inherit;False;Rim
+    Shadow Offset;1;6;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;19;-169.0332,-113.3899;Inherit;False;Rim
+    Smoothness;1;3;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;22;1070.967,-204.3899;Inherit;False;2;2;0;COLOR;0,0,0,0;False;1;FLOAT;0;False;1;COLOR;0\nNode;AmplifyShaderEditor.FunctionInput;7;192.8291,-135.6669;Inherit;False;Rim
+    Color;5;0;False;1;0;COLOR;1,1,1,1;False;1;COLOR;0\nNode;AmplifyShaderEditor.FunctionInput;13;-890.4756,-479.8177;Inherit;False;Rim
+    Scale;1;1;False;1;0;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.LerpOp;45;429.0653,65.62206;Inherit;False;3;0;FLOAT;1;False;1;FLOAT;0;False;2;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;48;-504.2365,-240.7678;Inherit;False;Rim
+    Power;1;2;False;1;0;FLOAT;5;False;1;FLOAT;0\nNode;AmplifyShaderEditor.SimpleAddOpNode;33;-529.7103,-352.4044;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FresnelNode;6;-279.5073,-348.4497;Inherit;False;Standard;WorldNormal;ViewDir;True;True;5;0;FLOAT3;0,0,1;False;4;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0.8;False;3;FLOAT;5;False;1;FLOAT;0\nNode;AmplifyShaderEditor.LerpOp;18;259.9668,-358.3899;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.AbsOpNode;49;52.06738,-400.6346;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.RangedFloatNode;17;-205.0332,-446.3899;Inherit;False;Constant;_001;0.01;0;0;Create;True;0;0;0;False;0;False;0.01;0;0;0;0;1;FLOAT;0\nNode;AmplifyShaderEditor.PowerNode;37;-1013.973,-280.7139;Inherit;False;True;2;0;FLOAT;0;False;1;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;51;-1396.217,-190.6293;Inherit;False;Rim
+    Shadow Power;1;7;False;1;0;FLOAT;1;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionOutput;24;1242.967,-199.3899;Inherit;False;True;-1;;0;False;1;0;COLOR;0,0,0,0;False;1;COLOR;0\nWireConnection;9;0;18;0\nWireConnection;9;1;7;0\nWireConnection;41;0;50;0\nWireConnection;43;1;27;0\nWireConnection;27;0;15;0\nWireConnection;27;1;41;0\nWireConnection;47;0;9;0\nWireConnection;47;1;45;0\nWireConnection;39;0;37;0\nWireConnection;16;0;17;0\nWireConnection;16;1;6;0\nWireConnection;22;0;47;0\nWireConnection;22;1;21;0\nWireConnection;45;1;46;0\nWireConnection;45;2;44;0\nWireConnection;33;0;13;0\nWireConnection;33;1;39;0\nWireConnection;6;2;33;0\nWireConnection;6;3;48;0\nWireConnection;18;0;16;0\nWireConnection;18;1;49;0\nWireConnection;18;2;19;0\nWireConnection;49;0;6;0\nWireConnection;37;0;43;0\nWireConnection;37;1;51;0\nWireConnection;24;0;22;0\nASEEND*/\n//CHKSM=ECEC7CADF0E50C2C5ED46D773EE3BD91BB85203B"
+  m_functionName: 
+  m_description: 
+  m_additionalIncludes:
+    m_additionalIncludes: []
+    m_outsideIncludes: []
+  m_additionalPragmas:
+    m_additionalPragmas: []
+    m_outsidePragmas: []
+  m_additionalDirectives:
+    m_validData: 0
+    m_isDirty: 0
+    m_moduleName: ' Additional Directives'
+    m_independentModule: 1
+    m_customEdited: 0
+    m_additionalDirectives: []
+    m_shaderFunctionDirectives: []
+    m_nativeDirectives: []
+    m_nativeDirectivesIndex: -1
+    m_nativeDirectivesFoldout: 0
+    m_directivesSaveItems: []
+  m_nodeCategory: 3
+  m_customNodeCategory: 
+  m_previewPosition: 0
+  m_hidden: 0
+  m_url: 

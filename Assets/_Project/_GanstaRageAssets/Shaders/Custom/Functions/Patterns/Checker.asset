@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b2425a2284af743826c689403a4924, type: 3}
+  m_Name: Checker
+  m_EditorClassIdentifier: 
+  m_functionInfo: "// Made with Amplify Shader Editor\n// Available at the Unity
+    Asset Store - http://u3d.as/y3X \n/*ASEBEGIN\nVersion=18301\n544;408;1167;536;325.722;122.3722;1;True;False\nNode;AmplifyShaderEditor.SimpleMultiplyOpNode;43;-857.9844,40.23616;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT;0;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.RangedFloatNode;51;0.6422119,146.4031;Inherit;False;Constant;_Two;Two;0;0;Create;True;0;0;False;0;False;2;0;0;0;0;1;FLOAT;0\nNode;AmplifyShaderEditor.RangedFloatNode;50;-1006.238,-130.499;Inherit;False;Constant;_Angle;Angle;0;0;Create;True;0;0;False;0;False;90;0;0;0;0;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;4;-1083.354,30.69389;Inherit;False;Tiling
+    Ratio;2;2;False;1;0;FLOAT2;1,1;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.FunctionInput;47;-861.7186,157.0802;Inherit;False;Offset;2;1;False;1;0;FLOAT2;0,0;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.BreakToComponentsNode;49;-673.8557,145.1153;Inherit;False;FLOAT2;1;0;FLOAT2;0,0;False;16;FLOAT;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT;5;FLOAT;6;FLOAT;7;FLOAT;8;FLOAT;9;FLOAT;10;FLOAT;11;FLOAT;12;FLOAT;13;FLOAT;14;FLOAT;15\nNode;AmplifyShaderEditor.SimpleAddOpNode;29;3.619446,35.38745;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionNode;72;-375.2,-71.5;Inherit;True;Wave;-1;;19;13b571c9e4b56594cbaf1c271f56bbd5;1,29,1;4;34;FLOAT2;0,0;False;30;FLOAT;1;False;9;FLOAT;2;False;33;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.BreakToComponentsNode;9;-679.2426,30.67358;Inherit;False;FLOAT2;1;0;FLOAT2;0,0;False;16;FLOAT;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT;5;FLOAT;6;FLOAT;7;FLOAT;8;FLOAT;9;FLOAT;10;FLOAT;11;FLOAT;12;FLOAT;13;FLOAT;14;FLOAT;15\nNode;AmplifyShaderEditor.FunctionNode;71;-375.2,139.5;Inherit;True;Wave;-1;;18;13b571c9e4b56594cbaf1c271f56bbd5;1,29,1;4;34;FLOAT2;0,0;False;30;FLOAT;1;False;9;FLOAT;2;False;33;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.RotatorNode;61;-649.3514,-169.7222;Inherit;False;3;0;FLOAT2;0,0;False;1;FLOAT2;0.5,0.5;False;2;FLOAT;1;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.RadiansOpNode;66;-847.9533,-123.3952;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FunctionInput;67;-835.6725,-305.9504;Inherit;False;UV;2;0;False;1;0;FLOAT2;0,0;False;1;FLOAT2;0\nNode;AmplifyShaderEditor.FunctionInput;42;-1067.696,110.672;Inherit;False;Tiling;1;3;False;1;0;FLOAT;5;False;1;FLOAT;0\nNode;AmplifyShaderEditor.FmodOpNode;28;187.6194,62.38745;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;2;False;1;FLOAT;0\nNode;AmplifyShaderEditor.TexCoordVertexDataNode;60;-1062.552,-310.3226;Inherit;False;0;2;0;5;FLOAT2;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4\nNode;AmplifyShaderEditor.FunctionOutput;0;348.7359,59.60917;Inherit;True;True;-1;;0;False;1;0;FLOAT;0;False;1;FLOAT;0\nWireConnection;43;0;4;0\nWireConnection;43;1;42;0\nWireConnection;49;0;47;0\nWireConnection;29;0;72;0\nWireConnection;29;1;71;0\nWireConnection;72;34;61;0\nWireConnection;72;9;9;0\nWireConnection;72;33;49;0\nWireConnection;9;0;43;0\nWireConnection;71;34;67;0\nWireConnection;71;9;9;1\nWireConnection;71;33;49;1\nWireConnection;61;0;67;0\nWireConnection;61;2;66;0\nWireConnection;66;0;50;0\nWireConnection;67;0;60;0\nWireConnection;28;0;29;0\nWireConnection;28;1;51;0\nWireConnection;0;0;28;0\nASEEND*/\n//CHKSM=7A72DF46561FE9676467E72506F016A1F2B3DFF0"
+  m_functionName: 
+  m_description: 
+  m_additionalIncludes:
+    m_additionalIncludes: []
+    m_outsideIncludes: []
+  m_additionalPragmas:
+    m_additionalPragmas: []
+    m_outsidePragmas: []
+  m_additionalDirectives:
+    m_validData: 0
+    m_isDirty: 0
+    m_moduleName: ' Additional Directives'
+    m_independentModule: 1
+    m_additionalDirectives: []
+    m_shaderFunctionDirectives: []
+    m_nativeDirectives: []
+    m_nativeDirectivesIndex: -1
+    m_nativeDirectivesFoldout: 0
+    m_directivesSaveItems: []
+  m_nodeCategory: 0
+  m_customNodeCategory: Patterns
+  m_previewPosition: 0
+  m_hidden: 0

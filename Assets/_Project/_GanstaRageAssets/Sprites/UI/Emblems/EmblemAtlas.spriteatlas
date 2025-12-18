@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EmblemAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: e64fd31e9d1448e42a42d28a878b1740, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 8fd50ca0547fdf747a26c12a37e972fd, type: 3}
+  - {fileID: 21300000, guid: 88ae25e14a3ba59469ba45f92f90c189, type: 3}
+  - {fileID: 21300000, guid: 6d5a7a62a96680446bc259d3604c94a6, type: 3}
+  - {fileID: 21300000, guid: f44f14e3620e3174db916f4e1f28d51f, type: 3}
+  - {fileID: 21300000, guid: ddf408d5755a7704e862705fa103895f, type: 3}
+  - {fileID: 21300000, guid: 8da9ff064e19d244ca877fa361307276, type: 3}
+  - {fileID: 21300000, guid: f8cf1a86647587849b52c637419b174d, type: 3}
+  - {fileID: 21300000, guid: aca676093d4e1c647bf6aa295b250870, type: 3}
+  - {fileID: 21300000, guid: b6240ca9a099deb489dfc78a0d948810, type: 3}
+  - {fileID: 21300000, guid: 2c1be77adef8b4f4f95be8fd66e383db, type: 3}
+  - {fileID: 21300000, guid: 1ddb939a86ce4344aa3f4508d33a2cbd, type: 3}
+  - {fileID: 21300000, guid: c618fefb8b1ab4245a0949820e261d66, type: 3}
+  - {fileID: 21300000, guid: f21ed57cf32d4db4e9703d5bd295ce3c, type: 3}
+  - {fileID: 21300000, guid: edc97fdc4f09ab842a5dbd7a7620a3a5, type: 3}
+  - {fileID: 21300000, guid: d1855eadb40ffb440b23c686436f86ea, type: 3}
+  - {fileID: 21300000, guid: 98c9410f15a54d3409cc3d87da83cfcd, type: 3}
+  - {fileID: 21300000, guid: 8f2a76df52ecbc843835e285162bb1a3, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - Bronze3
+  - Bronze1
+  - Quartz1
+  - Silver3
+  - Gold3
+  - Ruby1
+  - Ruby2
+  - Quartz3
+  - Silver1
+  - Bronze2
+  - Unranked
+  - Gold1
+  - Master
+  - Ruby3
+  - Quartz2
+  - Silver2
+  - Gold2
+  m_RenderDataMap: {}
+  m_Tag: EmblemAtlas
+  m_IsVariant: 0

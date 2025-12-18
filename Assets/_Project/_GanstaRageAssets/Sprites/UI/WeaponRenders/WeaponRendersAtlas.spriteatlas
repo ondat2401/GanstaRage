@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WeaponRendersAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 1
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 1
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 59984d27d6f821940adeacfeb6a96599, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 72f444c01b906b04d8d1a821290873a7, type: 3}
+  - {fileID: 21300000, guid: 58999bd04b4a8e0499eb65e595c3844e, type: 3}
+  - {fileID: 21300000, guid: e2851081effc4a346a3ecd8c5b516268, type: 3}
+  - {fileID: 21300000, guid: 9c69d8910f2c2904ca86da8d08b90134, type: 3}
+  - {fileID: 21300000, guid: 152f58a175a7bf749b57f16d10d37d69, type: 3}
+  - {fileID: 21300000, guid: 018ae0c15a72d9d4ea36b50da98d9040, type: 3}
+  - {fileID: 21300000, guid: e6c5aef14ec8b3c46ab171fad0676d1a, type: 3}
+  - {fileID: 21300000, guid: 8410e412d4ac1f54b87294fb1ec0f923, type: 3}
+  - {fileID: 21300000, guid: 531935225b2fe6449b89e4c5b1657685, type: 3}
+  - {fileID: 21300000, guid: ed9728e2f45c113448af4076042f7dcd, type: 3}
+  - {fileID: 21300000, guid: 8632f423200fb194cad38c1bb30ca111, type: 3}
+  - {fileID: 21300000, guid: b4595b53c922db64eba29e30bd4d3490, type: 3}
+  - {fileID: 21300000, guid: fdca136343c69954097ce80548f681af, type: 3}
+  - {fileID: 21300000, guid: 781919c3767dc6c44ac4140aae95223a, type: 3}
+  - {fileID: 21300000, guid: 28427c049a758394ea2d3f01ac60a25f, type: 3}
+  - {fileID: 21300000, guid: d52daf544df5f4b4c832ef07df2b8f08, type: 3}
+  - {fileID: 21300000, guid: 09989784132fc0f47949dc910e4b342c, type: 3}
+  - {fileID: 21300000, guid: 416e69a484390fa47a2c2ab8e02aa39b, type: 3}
+  - {fileID: 21300000, guid: 3eb71b253be9cdd449507f4429b67687, type: 3}
+  - {fileID: 21300000, guid: 24041e455163f6245a4dd1928b9db2df, type: 3}
+  - {fileID: 21300000, guid: 0742f4658475d9146bc7e36bba8fe17a, type: 3}
+  - {fileID: 21300000, guid: fdc427952a9024740a94a25003678fbe, type: 3}
+  - {fileID: 21300000, guid: b216d1e5642f6fe409c8322a7916e5c2, type: 3}
+  - {fileID: 21300000, guid: 87fe4a168bf029f43b64c40857609b14, type: 3}
+  - {fileID: 21300000, guid: e3c29466cd74d564897a0730fa9df467, type: 3}
+  - {fileID: 21300000, guid: 75f74f669af53b94a9219479441c9a14, type: 3}
+  - {fileID: 21300000, guid: e0edc5866ff5c2a4d99b6f1f4273788d, type: 3}
+  - {fileID: 21300000, guid: 7f4795d65a98c8647bbf6adc278fc330, type: 3}
+  - {fileID: 21300000, guid: 5bd9c2070d63ff144849c35714d8a6ea, type: 3}
+  - {fileID: 21300000, guid: fc7084a80614e7e4b98911b49813c895, type: 3}
+  - {fileID: 21300000, guid: 163dd4f8823d0d448a0df3fd4f926458, type: 3}
+  - {fileID: 21300000, guid: 816b03195a74da04d82ef95da7e187ba, type: 3}
+  - {fileID: 21300000, guid: 5b7394190834f094085583905a195279, type: 3}
+  - {fileID: 21300000, guid: f9935d394660bf54986832cea191cd73, type: 3}
+  - {fileID: 21300000, guid: c42ebf3ab2a74a144a616c3f6dc21c44, type: 3}
+  - {fileID: 21300000, guid: ac889baacf54b8046b0eca14e410aeef, type: 3}
+  - {fileID: 21300000, guid: 03235fba0a591d046a4f04b126b8b4e7, type: 3}
+  - {fileID: 21300000, guid: 0d50e04b6ea49804db78dcc2c42836be, type: 3}
+  - {fileID: 21300000, guid: 1240f18be916e6743be02f35e0cb40cc, type: 3}
+  - {fileID: 21300000, guid: 8f8aa1fbebcf3ff4c990da1fded11630, type: 3}
+  - {fileID: 21300000, guid: 087c980c20d38c04e9fd8c6df84fb6b2, type: 3}
+  - {fileID: 21300000, guid: abd006cc561a30d41a7b33ed040b616e, type: 3}
+  - {fileID: 21300000, guid: 5422040d004661d44b0d1cfc4f503bf5, type: 3}
+  - {fileID: 21300000, guid: 1e74a41d7cfb4d443825835631caba7e, type: 3}
+  - {fileID: 21300000, guid: 359fbc3d0bc06bd47ba85bb38d0d7296, type: 3}
+  - {fileID: 21300000, guid: 505fe24d37bfa374d862574abdd1bf41, type: 3}
+  - {fileID: 21300000, guid: 90f2d85ddaa77d044ae51f252ceff8d0, type: 3}
+  - {fileID: 21300000, guid: b36da44e413ec39459557192b992519e, type: 3}
+  - {fileID: 21300000, guid: ebba22ee09ef13c4482e55ad8dd19523, type: 3}
+  - {fileID: 21300000, guid: 0ac4941f04a21234db7da14652e4cfb6, type: 3}
+  - {fileID: 21300000, guid: 56fb7b1fcd745fd46876ce991700b163, type: 3}
+  - {fileID: 21300000, guid: 71f5577fd60de2b45a9b3e82c54d450e, type: 3}
+  - {fileID: 21300000, guid: b62b7bbfa3cc28a4dbe345133fd6da78, type: 3}
+  - {fileID: 21300000, guid: bf96f0dfb2ecdfa41975bd6f6ed5e1f5, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - M4_outline_
+  - SwadeOff_Outline
+  - Spas12_Outline
+  - Tec-9
+  - SwadeOff
+  - Baton_outline_
+  - Thompson_Outline
+  - Sten
+  - Baton
+  - RocketLauncher
+  - DesertEagle
+  - GrenadeLauncher
+  - Famas_Outline
+  - Tec-9_outline_
+  - SVD_Outline
+  - Knife_outline_
+  - SVD
+  - Pistol
+  - Karambit_Outline
+  - Minigun
+  - Uzi
+  - Katana_outline_
+  - Karambit
+  - Minigun_outline_
+  - Thompson
+  - RocketLauncher_outline_
+  - Sten_Outline
+  - Scar
+  - Sniper_outline_
+  - GrenadeLauncher_outline_
+  - AWP
+  - Type100
+  - Pistol_outline_
+  - Type100_outline_
+  - Scar_Outline
+  - Spas12
+  - Revolver_Outline
+  - Axe_Outline
+  - Knife
+  - Famas
+  - Uzi_outline
+  - Bat_outline_
+  - AWP_Outline
+  - DesertEagle_Outline
+  - AutomaticRifle_outline_
+  - Katana
+  - Bat
+  - Revolver
+  - Axe
+  - Shotgun
+  - AutomaticRifle
+  - Sniper
+  - M4
+  - Shotgun_outline_
+  m_RenderDataMap: {}
+  m_Tag: WeaponRendersAtlas
+  m_IsVariant: 0

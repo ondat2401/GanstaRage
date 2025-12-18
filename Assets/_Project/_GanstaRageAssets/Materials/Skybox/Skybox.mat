@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Skybox
+  m_Shader: {fileID: 4800000, guid: 7505a0f3999e2554da8d5f2ef4fe59cd, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Gradient:
+        m_Texture: {fileID: 2065348844505795718}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Angle: 0
+    - _Brightness: 0
+    - _BumpScale: 1
+    - _Contrast: 1
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _Gamma: 1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _HueShift: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _Saturation: 1
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _UVSec: 0
+    - _ZWrite: 1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+  m_BuildTextureStacks: []
+--- !u!28 &2065348844505795718
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: z__GradientTex{"mode":0,"colorKeys":[{"color":{"r":0.29803919792175295,"g":0.5396531820297241,"b":1.0,"a":1.0},"time":0.0},{"color":{"r":0.31372547149658205,"g":0.9565672278404236,"b":1.0,"a":1.0},"time":0.5000076293945313},{"color":{"r":0.5509433746337891,"g":1.0,"b":0.9001336693763733,"a":1.0},"time":0.5529412031173706},{"color":{"r":1.0,"g":0.9782156944274902,"b":0.8905660510063171,"a":1.0},"time":1.0}],"alphaKeys":[{"alpha":1.0,"time":0.0},{"alpha":1.0,"time":1.0}]}
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 320e37704166df088fc8e491b07b272c
+  m_ForcedFallbackFormat: 4
+  m_DownscaleFallback: 0
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 2
+  m_Width: 256
+  m_Height: 1
+  m_CompleteImageSize: 1024
+  m_MipsStripped: 0
+  m_TextureFormat: 5
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMasterTextureLimit: 0
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 1024
+  _typelessdata: ff4c8affff4c8affff4c8bffff4c8cffff4c8dffff4c8effff4c8fffff4c8fffff4c90ffff4c91ffff4c92ffff4c93ffff4c94ffff4c94ffff4c95ffff4c96ffff4d97ffff4d98ffff4d99ffff4d99ffff4d9affff4d9bffff4d9cffff4d9dffff4d9effff4d9effff4d9fffff4da0ffff4da1ffff4da2ffff4da3ffff4da3ffff4da4ffff4da5ffff4da6ffff4da7ffff4da8ffff4da8ffff4da9ffff4daaffff4dabffff4dacffff4dadffff4dadffff4daeffff4dafffff4db0ffff4db1ffff4eb2ffff4eb2ffff4eb3ffff4eb4ffff4eb5ffff4eb6ffff4eb7ffff4eb7ffff4eb8ffff4eb9ffff4ebaffff4ebbffff4ebcffff4ebcffff4ebdffff4ebeffff4ebfffff4ec0ffff4ec1ffff4ec1ffff4ec2ffff4ec3ffff4ec4ffff4ec5ffff4ec6ffff4ec6ffff4ec7ffff4ec8ffff4ec9ffff4ecaffff4ecbffff4ecbffff4fccffff4fcdffff4fceffff4fcfffff4fd0ffff4fd0ffff4fd1ffff4fd2ffff4fd3ffff4fd4ffff4fd5ffff4fd5ffff4fd6ffff4fd7ffff4fd8ffff4fd9ffff4fdaffff4fdaffff4fdbffff4fdcffff4fddffff4fdeffff4fdfffff4fdfffff4fe0ffff4fe1ffff4fe2ffff4fe3ffff4fe4ffff4fe4ffff4fe5ffff4fe6ffff50e7ffff50e8ffff50e9ffff50eaffff50eaffff50ebffff50ecffff50edffff50eeffff50efffff50efffff50f0ffff50f1ffff50f2ffff50f3ffff50f4ffff52f4feff57f5fcff5bf6faff60f7f8ff64f8f7ff69f8f5ff6df9f3ff72faf1ff76fbefff7bfcedff7ffdebff84fde9ff88fee7ff8cffe6ff8dffe6ff8effe5ff90ffe5ff91ffe5ff92ffe5ff93ffe5ff94ffe5ff95ffe5ff96ffe5ff97ffe5ff98fee5ff99fee5ff9afee5ff9bfee5ff9cfee5ff9dfee5ff9efee5ff9ffee5ffa0fee5ffa1fee5ffa2fee5ffa3fee5ffa4fee5ffa5fee5ffa6fee5ffa7fee5ffa8fee5ffa9fee5ffaafee5ffabfee5ffacfde5ffadfde5ffaefde5ffaffde5ffb0fde5ffb1fde5ffb2fde5ffb3fde5ffb4fde5ffb5fde5ffb6fde5ffb7fde5ffb8fde5ffb9fde5ffbafde5ffbbfde5ffbcfde5ffbdfde5ffbefde4ffbffde4ffc0fde4ffc1fce4ffc2fce4ffc3fce4ffc4fce4ffc5fce4ffc6fce4ffc7fce4ffc8fce4ffc9fce4ffcafce4ffcbfce4ffccfce4ffcdfce4ffcefce4ffcffce4ffd0fce4ffd1fce4ffd2fce4ffd3fce4ffd4fce4ffd5fbe4ffd6fbe4ffd7fbe4ffd8fbe4ffd9fbe4ffdafbe4ffdbfbe4ffdcfbe4ffddfbe4ffdefbe4ffdffbe4ffe0fbe4ffe1fbe4ffe2fbe4ffe3fbe4ffe4fbe4ffe5fbe4ffe6fbe4ffe7fbe4ffe8fbe4ffe9fbe4ffeafae4ffebfae4ffecfae4ffedfae3ffeefae3ffeffae3fff0fae3fff1fae3fff2fae3fff3fae3fff4fae3fff5fae3fff6fae3fff7fae3fff8fae3fff9fae3fffafae3fffbfae3fffcfae3fffdfae3fffef9e3fffff9e3
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 

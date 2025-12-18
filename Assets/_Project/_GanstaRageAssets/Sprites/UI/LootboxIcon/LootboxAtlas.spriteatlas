@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LootboxAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 44412472adf95fe4382eee026429cb68, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: ec3525d083d24f242a028e2c1e87923a, type: 3}
+  - {fileID: 21300000, guid: bb507141706222642affa4f5784b9645, type: 3}
+  - {fileID: 21300000, guid: 4a7203f32004f634ea4bc91099f7b74d, type: 3}
+  - {fileID: 21300000, guid: eefe9cd58e3128f4590e07a2de13111e, type: 3}
+  - {fileID: 21300000, guid: d67b5cb7cb29b6f4b9ea11c51b28094f, type: 3}
+  - {fileID: 21300000, guid: 9e008738d7e218f4aa9341e5f7948396, type: 3}
+  - {fileID: 21300000, guid: eddd0f6971f64f048996122f2ddd1bf6, type: 3}
+  - {fileID: 21300000, guid: 79796cab4067cf547969bbe680e19fa3, type: 3}
+  - {fileID: 21300000, guid: a108ee4c35c401b42884cedd8600634c, type: 3}
+  - {fileID: 21300000, guid: 22c88ddd01194414b89455efac3143a0, type: 3}
+  - {fileID: 21300000, guid: 57b5d38f0ba65f545a3decd89fa52a52, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - LootBoxRareBtn_Outline
+  - LootBoxStandar
+  - LootBoxEpicWeaponBtn_Outline
+  - LootBoxEpicWeapon
+  - LootBoxRareWeaponBtn
+  - LootBoxStandarBtn
+  - LootBoxRareBtn
+  - LootBoxRare
+  - LootBoxEpicWeaponBtn
+  - LootBoxStandarBtn_Outline
+  - LootBoxRareWeapon
+  m_RenderDataMap: {}
+  m_Tag: LootboxAtlas
+  m_IsVariant: 0

@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FakeWeaponAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: b8271c4c90db3d543bd25d5ea4a11298, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 6362cd002f2e16341b25a5a0dd7db213, type: 3}
+  - {fileID: 21300000, guid: 5a387b6088949874a8ca24f087224b41, type: 3}
+  - {fileID: 21300000, guid: 6926b132a5e239344a8586eeec8924b7, type: 3}
+  - {fileID: 21300000, guid: 9edd18e244f3d1646bd897954c4a1f88, type: 3}
+  - {fileID: 21300000, guid: 41ccdc874dc36f74f8db2e3f18d6388b, type: 3}
+  - {fileID: 21300000, guid: f9901e1866bdfe14a893bbfc62fe8b76, type: 3}
+  - {fileID: 21300000, guid: 3f8e949a548ca634d9b10dfcf41a6832, type: 3}
+  - {fileID: 21300000, guid: c67af64b94c997b4281943bac7539b2f, type: 3}
+  - {fileID: 21300000, guid: a2822cab77849fc40a244b38dac39868, type: 3}
+  - {fileID: 21300000, guid: 0268b0eb0f5ff3a45a5215d83f4a9820, type: 3}
+  - {fileID: 21300000, guid: bfcebe5c4d2acf54a9063d34caa526b5, type: 3}
+  - {fileID: 21300000, guid: 6c5cc78c20860954b9aeb4587c8a2ecd, type: 3}
+  - {fileID: 21300000, guid: 13e766bc1d1bcf64cbfdec9f0d68a3e2, type: 3}
+  - {fileID: 21300000, guid: f4ee5a6e4b43783419703d1825f3d622, type: 3}
+  - {fileID: 21300000, guid: 2c93cbaef60ffdd498ed2ac03fd27f13, type: 3}
+  - {fileID: 21300000, guid: e04e48fe16785d544b1c5e824c5159c5, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - FakeWeapon14
+  - FakeWeapon11
+  - FakeWeapon13
+  - FakeWeapon16
+  - FakeWeapon4
+  - FakeWeapon5
+  - FakeWeapon9
+  - FakeWeapon7
+  - FakeWeapon1
+  - FakeWeapon6
+  - FakeWeapon10
+  - FakeWeapon3
+  - FakeWeapon8
+  - FakeWeapon2
+  - FakeWeapon15
+  - FakeWeapon12
+  m_RenderDataMap: {}
+  m_Tag: FakeWeaponAtlas
+  m_IsVariant: 0

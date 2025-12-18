@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: InteractableAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 1
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 9affe8d28707333448de3bf4f0a7721d, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 18e7fe000036a8440a6469300e1dc51c, type: 3}
+  - {fileID: 21300000, guid: 5574e7f0a3b485548851ae8d3c52e8b4, type: 3}
+  - {fileID: 21300000, guid: 4d8d8851a1f541f468382f579c8528c0, type: 3}
+  - {fileID: 21300000, guid: 24fd2cb28aa84864096ba94d07ed633f, type: 3}
+  - {fileID: 21300000, guid: 0f4dbfd2c78b82d459f91e2723987ce2, type: 3}
+  - {fileID: 21300000, guid: 5c2b1a23e8a741446b87f77a1d9a3b78, type: 3}
+  - {fileID: 21300000, guid: 18e29c232765df343b4f78222a198aa2, type: 3}
+  - {fileID: 21300000, guid: 25cbe2734e5387c4c924949072655cea, type: 3}
+  - {fileID: 21300000, guid: bb3c6ef3990836649939252379ce19d1, type: 3}
+  - {fileID: 21300000, guid: 02841f3435ac2604eb48919c03f7477e, type: 3}
+  - {fileID: 21300000, guid: c4758ce50cfa8c24a831a4408ebfe670, type: 3}
+  - {fileID: 21300000, guid: 93bafa474ecc9b346bd41f9668726cb2, type: 3}
+  - {fileID: 21300000, guid: 8dbc89778b67b9e4089091c0a6533df0, type: 3}
+  - {fileID: 21300000, guid: 45dd80874a1f08e4982b495a35b330b6, type: 3}
+  - {fileID: 21300000, guid: 7a04aca7922c8ce4ab6062a2be0ec5e8, type: 3}
+  - {fileID: 21300000, guid: 3f85c0c7c31963e4da7103d7ee60ce10, type: 3}
+  - {fileID: 21300000, guid: 6045ef48bddfa5f49a436e28760e92fb, type: 3}
+  - {fileID: 21300000, guid: 75c61d1ab60a578469130729aa8203ce, type: 3}
+  - {fileID: 21300000, guid: 5319758a44028f64f95f52219d671ab8, type: 3}
+  - {fileID: 21300000, guid: 94d8132bf18b72f4a828466c3a74ac0b, type: 3}
+  - {fileID: 21300000, guid: ddbe8f5b48b651c48968da3b3e6c361f, type: 3}
+  - {fileID: 21300000, guid: 4db4106c23e3c394e9f5b1e64124358c, type: 3}
+  - {fileID: 21300000, guid: 7d7d597c45ee82f45b4a8fc248cb6686, type: 3}
+  - {fileID: 21300000, guid: b21e6a2e7a24d1643a300d7bdc9002c2, type: 3}
+  - {fileID: 21300000, guid: ab5affbe84483f247831db0c2030adb4, type: 3}
+  - {fileID: 21300000, guid: 9115394f6d1672847ae735d0aa07fa7d, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - zoneCornerOutline
+  - zoneCorner
+  - Gang
+  - Enter
+  - Repair
+  - Hat_Zone1
+  - ClockOutline
+  - Sell
+  - Garage
+  - Assign
+  - Hat_Zone4
+  - Hat_Zone3
+  - icon_lock2
+  - Exitcar
+  - Clothes
+  - icon_lock_stroke
+  - Drill
+  - icon_lock
+  - icon_lock_top
+  - Icon_Map_Gangsta
+  - icon_lock1
+  - Weapon
+  - Clock
+  - icon_lock_bottom
+  - Hat_Zone2
+  - OutlineZone
+  m_RenderDataMap: {}
+  m_Tag: InteractableAtlas
+  m_IsVariant: 0
