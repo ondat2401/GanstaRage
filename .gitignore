@@ -1,0 +1,11 @@
+Library
+Logs
+*.csproj
+creative_tap_music.sln
+*.sln
+LunaTemp
+Temp
+.vscode
+Packages
+ProjectSettings
+UserSettings
